@@ -9,6 +9,14 @@
 // a stranger family's group chat. No traffic, no alarm, no bus, no
 // cat: the joke is that politeness itself is what made me late.
 //
+// Sparring (3 candidates, same brief): this line beat B — "waved at
+// a bride, caught her bouquet, grandmother has my number and a date
+// for Sunday" (bouquet-catch is a worn trope, less unexpected) — and
+// C — "stopped for one duck, it brought 46 friends, a traffic cop,
+// and a camera crew" (third beat lands on me, not a victim). The
+// winner is the only one whose third beat is a third party's claim
+// on me: the family group chat.
+//
 // The program's only job is to write that line and nothing else.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
